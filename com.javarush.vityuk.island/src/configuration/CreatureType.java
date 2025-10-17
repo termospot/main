@@ -1,0 +1,6 @@
+package configuration;
+
+public enum CreatureType {
+//    WOLF, SNAKE, DUCK, CATERPILLAR, PLANT
+    BEAR, EAGLE, FOX, SNAKE, WOLF, BUFFALO, CATERPILLAR, DEER, DUCK, GOAT, HOG, HORSE, MOUSE, RABBIT, SHEEP, PLANT
+}
